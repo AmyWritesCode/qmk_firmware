@@ -14,7 +14,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include "tap_dance.h"
+#include "tap_dance_user.h"
 
 td_step_state_t td_get_step_state(tap_dance_state_t *state) {
     switch (state->count) {
@@ -28,7 +28,6 @@ td_step_state_t td_get_step_state(tap_dance_state_t *state) {
             }
             return TD_SINGLE_HOLD;
         case 2:
-
 #ifndef PERMISSIVE_HOLD
             if (state->interrupted) {
                 return TD_DOUBLE_SINGLE_TAP;

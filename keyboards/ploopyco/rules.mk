@@ -1,2 +1,3 @@
 VPATH += keyboards/ploopyco/common
-SRC += trackball.c
+SRC += trackball/drag_scroll.c
+SRC += trackball/drag_scroll_snap.c

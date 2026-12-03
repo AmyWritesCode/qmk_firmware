@@ -29,24 +29,33 @@ typedef union {
 } keyboard_config_t;
 
 extern keyboard_config_t keyboard_config;
-extern uint16_t          dpi_array[];
-extern float             scroll_div_array[];
 
 enum ploopy_keycodes {
-    DPI_CONFIG = SAFE_RANGE,
-    DRAG_SCROLL,
-    DRAG_SCROLL_OR_CLICK3,
-    SCROLL_DIV_CONFIG,
+    DRAG_SCROLL = QK_KB,
     HIRES_SCROLL,
-    SCROLL_AXIS_LOCK_H,
-    SCROLL_AXIS_LOCK_V,
-    SCROLL_AXIS_LOCK_CLEAR,
+    SCROLL_SNAP_H,
+    SCROLL_SNAP_V,
     SCROLL_AUTOSNAP,
-    VLM_SCROLL_DIV_CONFIG,
+    SCROLL_SNAP_CLEAR,
+    BULLET_TIME,
+    HYPER_SCROLL,
+    VOLUME_SCROLL,
+    CYCLE_DPI,
+    CYCLE_SCROLL_DIV,
     SAVE_CONFIG,
 };
 
+// void toggle_dpi_bullet_time(void);
+// void toggle_hyper_scroll(void);
 bool encoder_update_user(uint8_t index, bool clockwise);
 bool encoder_update_kb(uint8_t index, bool clockwise);
 void cycle_dpi(void);
+void cycle_dpi_reverse(void);
 void cycle_scroll_div(void);
+void cycle_scroll_div_reverse(void);
+// void set_bullet_time(bool on);
+// void toggle_bullet_time(void);
+
+void reset_bullet_time(void);
+void set_bullet_time_divisor(uint8_t value);
+void cycle_bullet_time(void);

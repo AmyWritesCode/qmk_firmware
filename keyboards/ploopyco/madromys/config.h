@@ -23,24 +23,30 @@
 #define POINTING_DEVICE_INVERT_Y
 #define PLOOPY_MANUALLY_SAVE_CONFIG
 #define TAPPING_TERM_PER_KEY
+#define LOCK_MOUSE_BUTTON_IDLE_TIMEOUT 5000
 
 /* ═════════════════ *
  *     Scrolling     *
  * ═════════════════ */
-#define PLOOPY_VLMSCROLL_DEBOUNCE 32
+#define PLOOPY_CURSOR_MODE_IDLE_TIMEOUT 5000
 
 /* Hi-res scrolling */
 #define POINTING_DEVICE_HIRES_SCROLL_ENABLE
 #define POINTING_DEVICE_HIRES_SCROLL_MULTIPLIER 120
 #define WHEEL_EXTENDED_REPORT // Necessary to send wheel reports with 16-bit values to avoid overflowing
 #define PLOOPY_HRSCROLL_DEBOUNCE 16
-#define PLOOPY_DRAGSCROLL_AUTOSNAP_ON_THRESHOLD 10
-#define PLOOPY_DRAGSCROLL_AUTOSNAP_OFF_THRESHOLD 30
 
 /* Drag-scroll */
 #define PLOOPY_DRAGSCROLL_MOMENTARY
 #define PLOOPY_DRAGSCROLL_INVERT
 #define PLOOPY_DRAGSCROLL_SCROLLOCK
+#define PLOOPY_DRAGSCROLL_MODE_IDLE_TIMEOUT 5000
+
+/* Snap to axis */
+// #define SCROLL_HISTORY_SIZE 25
+// #define SCROLL_HISTORY_FREQ 16
+// #define SCROLL_AUTOSNAP_IDLE_TIMEOUT 5000
+#define SCROLL_AUTOSNAP_TOLERANCE 80
 
 /* ════════════════ *
  *     Hardware     *
